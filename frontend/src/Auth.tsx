@@ -637,6 +637,48 @@ export default function Auth({ onAuthSuccess }: AuthProps) {
             transition-duration: .01ms !important;
           }
         }
+
+        /* FIX: Keep input text clear of the icons */
+        .finora-auth .auth-input-wrap {
+          position: relative !important;
+          display: block !important;
+          width: 100% !important;
+        }
+
+        .finora-auth .auth-input {
+          display: block !important;
+          width: 100% !important;
+          min-width: 0 !important;
+          box-sizing: border-box !important;
+          padding-left: 54px !important;
+          padding-right: 54px !important;
+          text-indent: 0 !important;
+          line-height: normal !important;
+        }
+
+        .finora-auth .auth-input-icon {
+          position: absolute !important;
+          left: 18px !important;
+          top: 50% !important;
+          transform: translateY(-50%) !important;
+          width: 18px !important;
+          height: 18px !important;
+          z-index: 2 !important;
+          pointer-events: none !important;
+        }
+
+        .finora-auth .auth-eye {
+          position: absolute !important;
+          right: 12px !important;
+          top: 50% !important;
+          transform: translateY(-50%) !important;
+          z-index: 3 !important;
+        }
+
+        .finora-auth .auth-input:focus {
+          padding-left: 54px !important;
+        }
+
       `}</style>
 
       <div className="auth-layout">
