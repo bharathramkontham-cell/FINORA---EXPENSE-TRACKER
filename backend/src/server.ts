@@ -21,7 +21,7 @@ app.use(
       const allowedOrigins = [
         "https://finora-expense-tracker-self.vercel.app",
         "http://localhost:5173",
-        "http://127.0.0.1:5173",
+        "http://192.168.1.9:5174",
       ];
 
       const isLocalNetwork =
